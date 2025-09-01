@@ -1,0 +1,165 @@
+# Hello World YAML with Various Data Structures
+---
+# Basic greeting
+greeting: "Hello, World!"
+
+# Personal information (nested object)
+person:
+  name: "John Doe"
+  age: 30
+  email: "john.doe@example.com"
+  active: true
+  
+# Address (deeply nested object)
+address:
+  home:
+    street: "123 Main Street"
+    city: "Anytown"
+    state: "CA"
+    zipcode: 12345
+    country: "USA"
+    coordinates:
+      latitude: 34.0522
+      longitude: -118.2437
+  work:
+    street: "456 Business Ave"
+    city: "Downtown"
+    state: "CA"
+    zipcode: 90210
+
+# Simple list
+favorite_colors:
+  - red
+  - blue
+  - green
+  - yellow
+
+# List of objects
+hobbies:
+  - name: "Photography"
+    skill_level: "intermediate"
+    years_practiced: 5
+    equipment:
+      - "DSLR Camera"
+      - "Tripod"
+      - "Various Lenses"
+  - name: "Cooking"
+    skill_level: "beginner"
+    years_practiced: 2
+    equipment:
+      - "Chef's Knife"
+      - "Cutting Board"
+      - "Cast Iron Pan"
+
+# Mixed data types
+profile:
+  username: "johndoe123"
+  member_since: 2020-01-15
+  premium_member: false
+  login_count: 1247
+  last_login: 2024-03-15T14:30:00Z
+  bio: |
+    This is a multi-line string
+    that demonstrates YAML's
+    literal block scalar style.
+  tags: ["developer", "photographer", "foodie"]
+
+# Nested arrays
+projects:
+  - title: "Website Redesign"
+    status: "completed"
+    team_members:
+      - role: "Designer"
+        name: "Alice Smith"
+      - role: "Developer"
+        name: "Bob Johnson"
+    technologies: ["HTML", "CSS", "JavaScript"]
+    milestones:
+      - date: 2024-01-01
+        description: "Project kickoff"
+      - date: 2024-02-15
+        description: "Design approval"
+      - date: 2024-03-01
+        description: "Development complete"
+
+# Configuration settings (nested objects with various types)
+settings:
+  database:
+    host: "localhost"
+    port: 5432
+    name: "myapp_db"
+    ssl_enabled: true
+    connection_pool:
+      min_connections: 5
+      max_connections: 20
+      timeout: 30
+  cache:
+    type: "redis"
+    ttl: 3600
+    servers:
+      - host: "cache1.example.com"
+        port: 6379
+        weight: 1.0
+      - host: "cache2.example.com"
+        port: 6379
+        weight: 0.5
+
+# Special values and null handling
+special_values:
+  null_value: null
+  empty_string: ""
+  boolean_true: true
+  boolean_false: false
+  integer: 42
+  float: 3.14159
+  scientific_notation: 1.23e-4
+  infinity: .inf
+  not_a_number: .nan
+
+# Multi-line strings with different styles
+documentation:
+  folded_style: >
+    This is a folded style string.
+    Line breaks will be converted to spaces,
+    but paragraph breaks will be preserved.
+
+    This is a new paragraph.
+  
+  literal_style: |
+    This is a literal style string.
+    All line breaks and formatting
+    will be preserved exactly as written.
+    
+        Even indentation is maintained.
+
+# Complex nested structure
+application:
+  name: "Hello World App"
+  version: "1.0.0"
+  environments:
+    development:
+      debug: true
+      database_url: "postgresql://localhost/app_dev"
+      external_apis:
+        weather_service:
+          url: "https://api.weather.com"
+          api_key: "dev_key_123"
+          rate_limit: 100
+        payment_gateway:
+          url: "https://sandbox.payments.com"
+          credentials:
+            public_key: "pk_test_123"
+            private_key: "sk_test_456"
+    production:
+      debug: false
+      database_url: "postgresql://prod-db.example.com/app"
+      external_apis:
+        weather_service:
+          url: "https://api.weather.com"
+          api_key: "prod_key_789"
+          rate_limit: 1000
+        payment_gateway:
+          url: "https://api.payments.com"
+          credentials:
+            public_key: "pk_live_789"
+            private_key: "sk_live_012"
